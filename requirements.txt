@@ -1,12 +1,14 @@
-streamlit
-geopandas
-folium
-shapely
-streamlit-folium
-fiona
-pandas
-numpy
-scikit-learn
-joblib
-matplotlib
-seaborn
+name: circular
+channels:
+  - defaults
+dependencies:
+  - python=3.14
+  - matplotlib
+  - jupyter
+  - numpy
+  - seaborn
+  - jupyterlab
+  - pandas
+  - fastapi
+  - uvicorn
+prefix: /home/jdavidram/Anaconda3/envs/circular
